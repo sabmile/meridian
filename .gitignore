@@ -1,0 +1,12 @@
+manager/includes/config.inc.php
+assets/cache/*
+!assets/cache/index.html
+!assets/cache/.htaccess
+assets/backup/*
+!pars/
+.DS_Store
+*.sql
+*.tar
+*.tar.gz
+*.zip
+*.log
